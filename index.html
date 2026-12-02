@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#100713">
+<title>A Little Confession ❤️</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+ margin:0;
+ padding:0;
+ box-sizing:border-box;
+}
+
+:root{
+ --pink:#ff6fae;
+ --purple:#a56bff;
+ --white:#fff;
+ --bg:#100713;
+}
+
+html{
+ scroll-behavior:smooth;
+}
+
+body{
+ background:var(--bg);
+ color:white;
+ font-family:Poppins,sans-serif;
+ overflow-x:hidden;
+}
+
+button{
+ font-family:inherit;
+ cursor:pointer;
+}
+
+#particles{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ overflow:hidden;
+ z-index:0;
+}
+
+.particle{
+ position:absolute;
+ bottom:-30px;
+ color:#ff6fae;
+ animation:floatUp linear forwards;
+ opacity:.7;
+}
+
+@keyframes floatUp{
+ to{
+  transform:translateY(-110vh) rotate(360deg);
+  opacity:0;
+ }
+}
+
+.ambient{
+ position:fixed;
+ inset:0;
+ pointer-events:none;
+ background:
+ radial-gradient(circle at 15% 20%,#8b176333,transparent 35%),
+ radial-gradient(circle at 85% 75%,#5424a533,transparent 35%);
+ z-index:0;
+}
+
+section{
+ position:relative;
+ z-index:1;
+}
+
+#intro{
+ position:fixed;
+ inset:0;
+ z-index:100;
+ display:flex;
+ justify-content:center;
+ align-items:center;
+ text-align:center;
+ padding:25px;
+ background:
+ radial-gradient(circle,#39142f,#100713 70%);
+ transition:opacity 1s,visibility 1s;
+}
+
+#intro.hide{
+ opacity:0;
+ visibility:hidden;
+}
+
+.intro-content{
+ max-width:600px;
+ animation:introShow 1.5s ease;
+}
+
+@keyframes introShow{
+ from{
+  opacity:0;
+  transform:translateY(35px);
+ }
+ to{
+  opacity:1;
+  transform:translateY(0);
+ }
+}
+
+.intro-heart{
+ font-size:75px;
+ animation:heartbeat 1.5s infinite;
+ filter:drop-shadow(0 0 25px #ff5ca5);
+}
+
+@keyframes heartbeat{
+ 50%{transform:scale(1.18)}
+}
+
+.intro-content h1{
+ font-family:"Great Vibes",cursive;
+ font-size:clamp(55px,10vw,90px);
+ color:#ff9ac8;
+ margin:20px 0;
+}
+
+.intro-content p{
+ color:#d9b9cf;
+ line-height:2;
+ font-size:14px;
+}
+
+.primary-btn{
+ border:1px solid #ff8dbb;
+ background:linear-gradient(135deg,#ff5a9e,#8c43d8);
+ color:white;
+ padding:15px 35px;
+ border-radius:50px;
+ margin-top:30px;
+ font-size:14px;
+ box-shadow:0 0 35px #ff5a9e55;
+ transition:.3s;
+}
+
+.primary-btn:hover{
+ transform:translateY(-4px) scale(1.04);
+ box-shadow:0 0 45px #ff5a9e99;
+}
+
+/* NAVIGATION */
+
+nav{
+ position:relative;
+ z-index:5;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:22px 8%;
+ border-bottom:1px solid #ffffff12;
+ backdrop-filter:blur(15px);
+}
+
+.logo{
+ font-family:"Great Vibes",cursive;
+ font-size:30px;
+ color:#ff8dbb;
+}
+
+.nav-links{
+ display:flex;
+ gap:25px;
+}
+
+.nav-links a{
+ color:#d8c3d5;
+ text-decoration:none;
+ font-size:12px;
+ transition:.3s;
+}
+
+.nav-links a:hover{
+ color:#ff8dbb;
+}
+
+/* HERO */
+
+.hero{
+ min-height:90vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ text-align:center;
+ padding:60px 20px;
+}
+
+.hero-inner{
+ max-width:850px;
+}
+
+.eyebrow{
+ color:#ff9ac8;
+ letter-spacing:5px;
+ font-size:11px;
+ margin-bottom:25px;
+}
+
+.hero h1{
+ font-family:"Great Vibes",cursive;
+ font-size:clamp(65px,12vw,125px);
+ line-height:1.15;
+ color:#ff91bd;
+ text-shadow:0 0 35px #ff559055;
+}
+
+.hero h2{
+ font-family:"Playfair Display",serif;
+ font-size:clamp(20px,4vw,34px);
+ font-weight:400;
+ margin:20px 0;
+}
+
+.hero p{
+ color:#cdb7ca;
+ line-height:2;
+ max-width:600px;
+ margin:auto;
+ font-size:14px;
+}
+
+.scroll{
+ margin-top:65px;
+ color:#ff8dbb;
+ font-size:12px;
+ letter-spacing:3px;
+ animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+ 50%{transform:translateY(10px)}
+}
+
+/* COMMON */
+
+.section{
+ padding:110px 8%;
+ text-align:center;
+}
+
+.section-label{
+ color:#ff89b8;
+ letter-spacing:5px;
+ font-size:10px;
+ margin-bottom:18px;
+}
+
+.section-title{
+ font-family:"Great Vibes",cursive;
+ font-size:clamp(45px,8vw,75px);
+ color:#ff9ac8;
+ margin-bottom:20px;
+}
+
+.section-description{
+ color:#cbb7ca;
+ max-width:650px;
+ margin:0 auto 45px;
+ line-height:2;
+ font-size:14px;
+}
+
+/* MESSAGE CARD */
+
+.message-card{
+ max-width:750px;
+ margin:auto;
+ padding:55px 35px;
+ border:1px solid #ffffff22;
+ border-radius:28px;
+ background:linear-gradient(145deg,#ffffff0d,#ff6fae09);
+ backdrop-filter:blur(20px);
+ box-shadow:0 20px 80px #0005;
+ transform-style:preserve-3d;
+ transition:transform .2s;
+}
+
+.message-card .symbol{
+ font-size:50px;
+ color:#ff7eb4;
+ margin-bottom:20px;
+}
+
+.message-card h3{
+ font-family:"Playfair Display",serif;
+ font-size:26px;
+ font-weight:400;
+ margin-bottom:22px;
+}
+
+.message-card p{
+ font-size:14px;
+ color:#d5c3d2;
+ line-height:2.2;
+}
+
+/* MOMENTS */
+
+.moments{
+ display:grid;
+ grid-template-columns:repeat(3,1fr);
+ gap:20px;
+ max-width:1000px;
+ margin:auto;
+}
+
+.moment{
+ min-height:230px;
+ padding:30px 20px;
+ border-radius:24px;
+ border:1px solid #ffffff20;
+ background:linear-gradient(145deg,#35142d,#1b1026);
+ display:flex;
+ flex-direction:column;
+ justify-content:center;
+ align-items:center;
+ transition:.4s;
+}
+
+.moment:hover{
+ transform:translateY(-12px) rotateX(5deg);
+ box-shadow:0 15px 40px #ff4f9b22;
+ border-color:#ff79b5;
+}
+
+.moment .emoji{
+ font-size:45px;
+ margin-bottom:20px;
+}
+
+.moment h3{
+ font-family:"Playfair Display",serif;
+ font-size:20px;
+ margin-bottom:12px;
+ color:#ffafd0;
+}
+
+.moment p{
+ color:#cbb7ca;
+ font-size:12px;
+ line-height:1.8;
+}
+
+/* CONFESSION */
+
+.confession{
+ padding:120px 20px;
+ text-align:center;
+ background:radial-gradient(circle,#36142e,#100713 75%);
+}
+
+.confession-box{
+ max-width:750px;
+ margin:auto;
+}
+
+.confession h2{
+ font-family:"Great Vibes",cursive;
+ font-size:clamp(55px,10vw,95px);
+ color:#ff8dbb;
+ margin:25px 0;
+}
+
+.confession p{
+ color:#d6c1d2;
+ line-height:2.2;
+ font-size:14px;
+}
+
+.answer-buttons{
+ display:flex;
+ justify-content:center;
+ flex-wrap:wrap;
+ gap:18px;
+ margin-top:35px;
+}
+
+.answer-btn{
+ border:0;
+ border-radius:50px;
+ padding:16px 40px;
+ font-size:14px;
+ font-weight:600;
+ transition:.3s;
+}
+
+.yes{
+ color:white;
+ background:linear-gradient(135deg,#ff4e9a,#9e42dc);
+ box-shadow:0 0 30px #ff4e9a55;
+}
+
+.yes:hover{
+ transform:scale(1.1);
+}
+
+.later{
+ color:#fff;
+ background:#ffffff12;
+ border:1px solid #ffffff35;
+}
+
+#result{
+ display:none;
+ margin:45px auto 0;
+ padding:35px 25px;
+ max-width:550px;
+ background:#ffffff0c;
+ border:1px solid #ff8dbb55;
+ border-radius:25px;
+ animation:introShow 1s ease;
+}
+
+#result h3{
+ font-family:"Great Vibes",cursive;
+ font-size:55px;
+ color:#ff9ac8;
+ margin-bottom:15px;
+}
+
+#result p{
+ font-size:13px;
+ line-height:2;
+}
+
+/* FOOTER */
+
+footer{
+ position:relative;
+ z-index:1;
+ text-align:center;
+ padding:45px 20px;
+ border-top:1px solid #ffffff15;
+}
+
+footer h3{
+ font-family:"Great Vibes",cursive;
+ font-size:35px;
+ color:#ff9ac8;
+ margin-bottom:10px;
+}
+
+footer p{
+ font-size:11px;
+ color:#a994a9;
+ line-height:2;
+}
+
+.music-btn{
+ position:fixed;
+ z-index:20;
+ bottom:20px;
+ right:20px;
+ width:50px;
+ height:50px;
+ border-radius:50%;
+ background:#ff6fae;
+ border:0;
+ color:white;
+ font-size:20px;
+ box-shadow:0 0 25px #ff6fae66;
+}
+
+.reveal{
+ opacity:0;
+ transform:translateY(40px);
+ transition:1s ease;
+}
+
+.reveal.visible{
+ opacity:1;
+ transform:translateY(0);
+}
+
+/* MOBILE */
+
+@media(max-width:650px){
+
+ nav{
+  padding:18px 5%;
+ }
+
+ .nav-links{
+  gap:12px;
+ }
+
+ .nav-links a{
+  font-size:10px;
+ }
+
+ .logo{
+  font-size:25px;
+ }
+
+ .section{
+  padding:85px 6%;
+ }
+
+ .moments{
+  grid-template-columns:1fr;
+ }
+
+ .moment{
+  min-height:190px;
+ }
+
+ .message-card{
+  padding:40px 23px;
+ }
+
+ .hero{
+  min-height:85vh;
+ }
+
+ .answer-buttons{
+  flex-direction:column;
+  align-items:center;
+ }
+
+ .answer-btn{
+  width:220px;
+ }
+
+}
+</style>
+</head>
+
+<body>
+
+<div class="ambient"></div>
+<div id="particles"></div>
+
+<!-- INTRO SCREEN -->
+
+<div id="intro">
+ <div class="intro-content">
+  <div class="intro-heart">♥</div>
+
+  <h1>A Little Confession</h1>
+
+  <p>
+   কিছু কথা আছে, যা অনেকদিন ধরে মনের মধ্যে জমে আছে...<br>
+   Today, there's something special waiting for you.
+  </p>
+
+  <button class="primary-btn" onclick="enterWebsite()">
+   Open My Heart ♡
+  </button>
+ </div>
+</div>
+
+<!-- NAVIGATION -->
+
+<nav>
+ <div class="logo">A Little Confession</div>
+
+ <div class="nav-links">
+  <a href="#home">Home</a>
+  <a href="#message">Message</a>
+  <a href="#moments">Feelings</a>
+  <a href="#confession">Confession</a>
+ </div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+ <div class="hero-inner">
+
+  <div class="eyebrow">A MESSAGE FROM THE HEART</div>
+
+  <h1>Hey Beautiful...</h1>
+
+  <h2>Someone has something to tell you ❤️</h2>
+
+  <p>
+   Some feelings are difficult to express in words.
+   But sometimes, a little courage can make an
+   ordinary day unforgettable.
+
+   <br><br>
+
+   কিছু অনুভূতি ভাষায় প্রকাশ করা কঠিন।
+   তবুও আজ কিছু কথা বলার ছোট্ট একটা চেষ্টা।
+  </p>
+
+  <div class="scroll">SCROLL TO DISCOVER ↓</div>
+
+ </div>
+</section>
+
+<!-- MESSAGE -->
+
+<section class="section reveal" id="message">
+
+ <div class="section-label">CHAPTER 01</div>
+
+ <h2 class="section-title">A Little Message</h2>
+
+ <p class="section-description">
+  A few words that come straight from the heart.
+  হৃদয়ের কিছু ছোট্ট কথা।
+ </p>
+
+ <div class="message-card" id="tiltCard">
+
+  <div class="symbol">♡</div>
+
+  <h3>Dear Someone Special...</h3>
+
+  <p>
+   I don't know when it started,
+   but somewhere along the way,
+   you became someone who makes
+   ordinary moments feel special.
+
+   <br><br>
+
+   জানি না কখন থেকে শুরু হয়েছে,
+   কিন্তু ধীরে ধীরে তুমি এমন একজন হয়ে উঠেছো,
+   যার কথা ভাবলে মনটা ভালো হয়ে যায়।
+
+   <br><br>
+
+   Maybe you don't know how special you are,
+   but this little website is my way of
+   expressing something I couldn't say easily.
+  </p>
+
+ </div>
+</section>
+
+<!-- FEELINGS -->
+
+<section class="section reveal" id="moments">
+
+ <div class="section-label">CHAPTER 02</div>
+
+ <h2 class="section-title">Little Feelings</h2>
+
+ <p class="section-description">
+  Not a perfect story, just some beautiful feelings.
+  কোনো গল্প নয়, কিছু সুন্দর অনুভূতি।
+ </p>
+
+ <div class="moments">
+
+  <div class="moment">
+   <div class="emoji">✨</div>
+   <h3>Your Smile</h3>
+   <p>
+    A simple smile can make a day brighter.
+    তোমার হাসিটা সত্যিই সুন্দর একটা মুহূর্ত।
+   </p>
+  </div>
+
+  <div class="moment">
+   <div class="emoji">🌙</div>
+   <h3>Your Presence</h3>
+   <p>
+    Some people make moments feel special.
+    তোমার উপস্থিতি অনেক কিছু সুন্দর করে তোলে।
+   </p>
+  </div>
+
+  <div class="moment">
+   <div class="emoji">💗</div>
+   <h3>My Feelings</h3>
+   <p>
+    Simple feelings, honestly expressed.
+    মনের কথাগুলো শুধু সত্যি করে বলতে চাই।
+   </p>
+  </div>
+
+ </div>
+</section>
+
+<!-- QUOTE -->
+
+<section class="section reveal">
+
+ <div class="section-label">CHAPTER 03</div>
+
+ <h2 class="section-title">A Beautiful Thought</h2>
+
+ <div class="message-card">
+
+  <div class="symbol">❝</div>
+
+  <h3>Some people are like stars...</h3>
+
+  <p>
+   Even from a distance, they make the sky beautiful.
+
+   <br><br>
+
+   কিছু মানুষ দূরে থেকেও জীবনের আকাশটা সুন্দর করে দেয়।
+   তুমি হয়তো জানো না, কিন্তু তুমি তেমনই একজন।
+  </p>
+
+ </div>
+
+</section>
+
+<!-- CONFESSION -->
+
+<section class="confession reveal" id="confession">
+
+ <div class="confession-box">
+
+  <div class="section-label">THE FINAL CHAPTER</div>
+
+  <h2>One Last Question...</h2>
+
+  <p>
+   So, after all these little words,
+   there's just one thing left to ask.
+
+   <br><br>
+
+   এত কথার শেষে শুধু একটা প্রশ্ন করতে চাই...
+  </p>
+
+  <h2>Would You Like To Know Me Better? ❤️</h2>
+
+  <p>
+   No pressure, no expectations.
+   Your feelings and your choice will always matter.
+
+   <br><br>
+
+   কোনো চাপ নেই, কোনো প্রত্যাশাও নেই।
+   তোমার সিদ্ধান্ত সবসময় সম্মানের।
+  </p>
+
+  <div class="answer-buttons">
+
+   <button class="answer-btn yes" onclick="showAnswer()">
+    YES ❤️
+   </button>
+
+   <button class="answer-btn later" onclick="showLater()">
+    Maybe Later 🌸
+   </button>
+
+  </div>
+
+  <div id="result">
+   <h3 id="resultTitle">A Beautiful Beginning!</h3>
+
+   <p id="resultMessage">
+    Thank you for making this moment special.
+    Here's to a new beginning! ❤️
+   </p>
+
+   <div style="font-size:40px;margin-top:20px">
+    💗 ✨ 🌹
+   </div>
+
+  </div>
+
+ </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+ <h3>Made With Love ♡</h3>
+
+ <p>
+  A little website, a little courage,
+  and a lot of feelings.
+
+  <br>
+
+  Some feelings deserve to be expressed.
+  ❤️
+ </p>
+
+ <p style="margin-top:20px">
+  © 2026 | A Little Confession
+ </p>
+</footer>
+
+<button class="music-btn" id="musicBtn"
+ onclick="toggleMusic()" aria-label="Toggle music">
+ ♫
+</button>
+
+<script>
+
+/* INTRO */
+
+function enterWebsite(){
+
+ document.getElementById("intro").classList.add("hide");
+
+}
+
+/* FLOATING HEARTS */
+
+function createParticle(){
+
+ const particle=document.createElement("div");
+
+ const symbols=["♥","♡","✦","✨"];
+
+ particle.className="particle";
+
+ particle.textContent=
+ symbols[Math.floor(Math.random()*symbols.length)];
+
+ particle.style.left=Math.random()*100+"vw";
+
+ particle.style.fontSize=
+ (12+Math.random()*22)+"px";
+
+ const duration=5+Math.random()*6;
+
+ particle.style.animationDuration=duration+"s";
+
+ document.getElementById("particles").appendChild(particle);
+
+ setTimeout(()=>particle.remove(),duration*1000);
+
+}
+
+setInterval(createParticle,400);
+
+
+/* SCROLL REVEAL */
+
+const observer=new IntersectionObserver(entries=>{
+
+ entries.forEach(entry=>{
+
+  if(entry.isIntersecting){
+
+   entry.target.classList.add("visible");
+
+  }
+
+ });
+
+},{threshold:0.12});
+
+document.querySelectorAll(".reveal").forEach(el=>{
+
+ observer.observe(el);
+
+});
+
+
+/* YES BUTTON */
+
+function showAnswer(){
+
+ const result=document.getElementById("result");
+
+ document.getElementById("resultTitle").textContent=
+ "A Beautiful Beginning!";
+
+ document.getElementById("resultMessage").textContent=
+ "Thank you for being open to knowing each other better. Let's make new memories, one step at a time. ❤️";
+
+ result.style.display="block";
+
+ celebrate();
+
+ result.scrollIntoView({
+  behavior:"smooth",
+  block:"center"
+ });
+
+}
+
+
+/* MAYBE LATER */
+
+function showLater(){
+
+ const result=document.getElementById("result");
+
+ document.getElementById("resultTitle").textContent=
+ "Thank You For Being Honest 🌸";
+
+ document.getElementById("resultMessage").textContent=
+ "Your feelings and your choice matter. No pressure, and wishing you beautiful days ahead. ❤️";
+
+ result.style.display="block";
+
+ result.scrollIntoView({
+  behavior:"smooth",
+  block:"center"
+ });
+
+}
+
+
+/* CELEBRATION */
+
+function celebrate(){
+
+ for(let i=0;i<55;i++){
+
+  setTimeout(createParticle,i*60);
+
+ }
+
+}
+
+
+/* 3D CARD */
+
+const card=document.getElementById("tiltCard");
+
+if(window.matchMedia("(hover:hover)").matches){
+
+ card.addEventListener("mousemove",e=>{
+
+  const rect=card.getBoundingClientRect();
+
+  const x=e.clientX-rect.left;
+
+  const y=e.clientY-rect.top;
+
+  const rotateY=((x/rect.width)-.5)*10;
+
+  const rotateX=((y/rect.height)-.5)*-10;
+
+  card.style.transform=
+   `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+
+ });
+
+ card.addEventListener("mouseleave",()=>{
+
+  card.style.transform=
+   "perspective(1000px) rotateX(0) rotateY(0)";
+
+ });
+
+}
+
+
+/* OPTIONAL AMBIENT MUSIC
+   Browser audio starts only after user interaction.
+   No external music file required.
+*/
+
+let audioContext=null;
+let oscillator=null;
+let gainNode=null;
+let musicPlaying=false;
+
+function toggleMusic(){
+
+ const btn=document.getElementById("musicBtn");
+
+ if(!audioContext){
+
+  const AudioContextClass=
+   window.AudioContext||window.webkitAudioContext;
+
+  if(!AudioContextClass){
+   btn.textContent="×";
+   return;
+  }
+
+  audioContext=new AudioContextClass();
+
+ }
+
+ if(audioContext.state==="suspended"){
+  audioContext.resume();
+ }
+
+ if(!musicPlaying){
+
+  oscillator=audioContext.createOscillator();
+
+  gainNode=audioContext.createGain();
+
+  oscillator.type="sine";
+
+  oscillator.frequency.value=174.61;
+
+  gainNode.gain.value=0.025;
+
+  oscillator.connect(gainNode);
+
+  gainNode.connect(audioContext.destination);
+
+  oscillator.start();
+
+  musicPlaying=true;
+
+  btn.textContent="Ⅱ";
+
+ }else{
+
+  if(oscillator){
+   oscillator.stop();
+   oscillator=null;
+  }
+
+  musicPlaying=false;
+
+  btn.textContent="♫";
+
+ }
+
+}
+
+</script>
+
+</body>
+</html>
